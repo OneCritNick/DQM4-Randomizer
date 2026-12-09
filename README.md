@@ -1,4 +1,4 @@
-# Randomizer 0.8.0
+# Little Randomizer 0.8.0
 
 A **seeded monster randomizer** for **DRAGON QUEST MONSTERS: The Withered World (PC)**. Field monsters, the
 super-strong monsters, your starting monsters and (optionally) the bosses become other species. Talents and item drops
@@ -15,8 +15,8 @@ v4.0.0). Please play offline while using mods.
 4. Drag and drop the `DragonQuestMonsters4` folder from the zip directly into your game directory (not into any of
    the folders in it). Afterwards this file exists:
    `DragonQuestMonsters4\Binaries\Win64\ue4ss\Mods\Randomizer\dlls\main.dll`
-5. Start the game and open the Mod Hub menu (**F4**, or **R1 + L3** on a controller) > **Randomizer**. Pick a preset
-   (for example **Random monsters**) and a seed.
+5. Start the game and open the Mod Hub menu (**F4**, or **R1 + L3** on a controller) > **Little Randomizer**. Pick a
+   preset (for example **Random**) and a seed.
 
 To uninstall, delete the `Randomizer` folder again. Its settings stay in `ue4ss\Mods\ModHub\settings\Randomizer.lua`
 until you delete that file too.
@@ -58,7 +58,7 @@ way.
 | Random item drops | every species drops other items (key items excluded); the drop chances stay the game's |
 | Starter helper | at a new game: shows which monsters each heroine can start with and which answers to the personality questions give which one (on by default, also without randomized starters) |
 
-Presets: **Vanilla**, **Same rank**, **Same family**, **Random monsters**, **Chaos** (+ random talents and item drops)
+Presets: **Vanilla**, **Same rank**, **Same family**, **Random**, **Chaos** (+ random talents and item drops)
 and **Boss chaos** (+ every boss option). Each option's help text in the menu tells exactly what it does.
 
 ## Good to know
@@ -70,7 +70,7 @@ and **Boss chaos** (+ every boss option). Each option's help text in the menu te
   (safe to delete).
 * Everything is changed in memory only, never in the game files. Your save holds the monsters you scouted; turning the
   mod off brings back the normal monsters in the field.
-* Online: Mod Hub pauses the Randomizer while an online screen is open.
+* Online: Mod Hub pauses Little Randomizer while an online screen is open.
 * With Mod Hub 1.3.0 or newer, options that do nothing with the current settings are greyed out with the reason.
 * Full game only.
 * Something wrong? Open an [issue](https://github.com/OneCritNick/DQM4-Randomizer/issues) and attach

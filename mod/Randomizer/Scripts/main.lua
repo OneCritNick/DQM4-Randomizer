@@ -1,5 +1,5 @@
 --[[
-Randomizer: a seeded monster randomizer for Dragon Quest Monsters: The Withered World (the full game and the demo).
+Little Randomizer: a seeded monster randomizer for Dragon Quest Monsters: The Withered World (the full game and the demo).
 Needs Mod Hub (its options, presets and the seed are in the Mod Hub menu, default key F4).
 
 Two parts in one mod folder:
@@ -53,7 +53,7 @@ log("v%s loaded: options are in the Mod Hub menu", VERSION)
 -- the online guard lives in Mod Hub (1.2.0+); the client comes from the hub's folder, so an older hub has none
 if type(hub.online) ~= "function" then
     log("this Mod Hub has no online guard: update Mod Hub to 1.2.0 or newer (it pauses the mods on online screens)")
-    hub.notice("Randomizer: please update Mod Hub to 1.2.0 or newer (online guard).", 8)
+    hub.notice("Little Randomizer: please update Mod Hub to 1.2.0 or newer (online guard).", 8)
 end
 
 local function logPlan(full)
@@ -187,7 +187,7 @@ local function tick()
                 logPlan(changed or wasFirst or pushedFull ~= true)
                 pushedFull = true
                 if changed and not wasFirst then
-                    hub.notice("Randomizer: the new monsters appear from the next area you enter (or teleport).", 5)
+                    hub.notice("Little Randomizer: the new monsters appear from the next area you enter (or teleport).", 5)
                 end
             end
         elseif not ok then

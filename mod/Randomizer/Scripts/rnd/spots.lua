@@ -32,11 +32,11 @@ function M.notice(on)
     if not ok then return nil end
     if busy and st.told == nil then
         st.told = "searching"
-        return "Randomizer: finding the spawn spots (a few seconds). Until then monsters come as one species per kind."
+        return "Little Randomizer: finding the spawn spots (a few seconds). Until then monsters come as one species per kind."
     end
     if not busy and st.told == "searching" then
         st.told = "done"
-        return string.format("Randomizer: every spawn spot has its own species now (%d spots).", found or 0)
+        return string.format("Little Randomizer: every spawn spot has its own species now (%d spots).", found or 0)
     end
     return nil
 end

@@ -141,7 +141,7 @@ M.PRESETS = {
     { name = "Vanilla", values = {} },
     { name = "Same rank", values = { ["field.mode"] = "rank", ["strong.mode"] = "rank" } },
     { name = "Same family", values = { ["field.mode"] = "family", ["strong.mode"] = "family" } },
-    { name = "Random monsters", values = { ["field.mode"] = "random", ["strong.mode"] = "random", ["starter.mode"] = "random" } },
+    { name = "Random", values = { ["field.mode"] = "random", ["strong.mode"] = "random", ["starter.mode"] = "random" } },
     { name = "Chaos", values = { ["field.mode"] = "random", ["strong.mode"] = "random", ["starter.mode"] = "random",
         ["talents.mode"] = "seed", ["drops.mode"] = "random" } },
     { name = "Boss chaos", values = { ["field.mode"] = "random", ["strong.mode"] = "random", ["starter.mode"] = "random",
@@ -154,7 +154,7 @@ for _, d in ipairs(M.DEFS) do M.byId[d.id] = d end
 
 function M.schema(version)
     return {
-        protocol = 1, id = "Randomizer", name = "Randomizer", version = version,
+        protocol = 1, id = "Randomizer", name = "Little Randomizer", version = version,
         description = "Seeded monster randomizer: field and super-strong monsters, starters, bosses, talents and item " ..
             "drops. New monsters show from the next area you enter (with Every spawn different or Fixed species per " ..
             "spot: from the next monster that appears).",
